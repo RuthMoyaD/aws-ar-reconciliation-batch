@@ -1,0 +1,17 @@
+# Ignore raw and processed datasets (too large for GitHub)
+data/raw/*.csv
+data/processed/*
+!data/processed/.gitkeep
+
+# Python / virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# macOS / editor files
+.DS_Store
+.vscode/
+
+# Credentials / local config
+.env
+*.pem
