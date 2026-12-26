@@ -4,3 +4,5 @@ Batch Big Data pipeline built on AWS to automate **bank reconciliation**, **data
 
 ## Business Problem
 Companies issue thousands of invoices every month while receiving payments via bank transfer, card, or direct debit. Amount mismatches, duplicate references, missing tax IDs, and overdue invoices make manual reconciliation in Excel error-prone and slow.
+
+## Work in progress....
